@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "Vicinity",
+    "slug": "vicinity",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.vicinity.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Vicinity uses your location to find people nearby.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Vicinity uses your location in the background to stay connected.",
+        "NSMicrophoneUsageDescription": "Vicinity needs microphone access for push-to-talk.",
+        "NSBluetoothAlwaysUsageDescription": "Vicinity uses Bluetooth to improve proximity detection."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#000000"
+      },
+      "package": "com.vicinity.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "RECORD_AUDIO",
+        "BLUETOOTH",
+        "BLUETOOTH_ADMIN",
+        "BLUETOOTH_CONNECT",
+        "BLUETOOTH_SCAN"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Vicinity uses your location to find people nearby."
+        }
+      ]
+    ],
+    "scheme": "vicinity",
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
